@@ -1,6 +1,12 @@
-# 3970. Shortest Path With At Most K Consecutive Identical Characters
+# 462. Minimum Moves to Equal Array Elements II
 
 
 
-def shortestPath(n,edges,labels,k):
-    
+def minMoves2(nums):
+    n=len(nums)
+    nums.sort()
+    target=nums[n//2]
+    ans=0
+    for i in nums:
+        ans+=abs(i-target)
+    return ans

@@ -16,7 +16,6 @@ def countServers(grid):
         for j in range(m):
             if (count[i]>1 or count[n+j]>1) and grid[i][j]:
                 ans+=1
-    print(count)
     return ans
 
 mat = [[1,1,0,0],[0,0,1,0],[0,0,1,0],[0,0,0,1]]
