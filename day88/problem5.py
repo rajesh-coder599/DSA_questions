@@ -1,4 +1,4 @@
-# 
+# 4146. Maximum Score With Switching and Decay Penalties I
 
 
 
@@ -31,3 +31,4 @@ e=[[6,4,-5],[-2,5,0],[-4,-4,-4]]
 t=[[0,553,970],[965,0,674],[273,434,0]]
 d=[988,7,295]
 print(maxScore(e,t,d))
+

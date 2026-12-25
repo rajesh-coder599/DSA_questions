@@ -1,7 +1,7 @@
 # 4147. Sum of Subarray Extremum Ratios II
 
 
-
+## wrong ans but still pushing it ......
 def extremumRatioSum(nums):
     n=len(nums)
     if n==1:
